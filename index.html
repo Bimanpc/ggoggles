@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Αλλαγή value και εμφάνιση</title>
+</head>
+<body>
+
+    <input type="text" id="idvalue" value="Αρχική τιμή">
+    <button onclick="changeValue()">Αλλαγή τιμής</button>
+
+    <p id="result"></p>
+
+    <script>
+        function changeValue() {
+            // αλλάζουμε την τιμή του input
+            document.getElementById("idvalue").value = "Νέα τιμή";
+
+            // παίρνουμε την τιμή και την εμφανίζουμε
+            let val = document.getElementById("idvalue").value;
+            document.getElementById("result").innerText = "Η τιμή είναι: " + val;
+        }
+    </script>
+
+</body>
+</html>
